@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abi Idris | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #090d18;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #8b9cff;
+}
+
+nav a {
+    color: #aab5c9;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8b9cff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 12%;
+    background:
+      radial-gradient(ellipse at 80% 30%, #25346a55, transparent 50%),
+      radial-gradient(ellipse at 10% 80%, #66339922, transparent 50%);
+}
+
+.tag {
+    color: #8b9cff;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.12;
+    max-width: 850px;
+    letter-spacing: -3px;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #8b9cff, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.description {
+    max-width: 600px;
+    color: #94a3b8;
+    margin: 25px 0 35px;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #788aff;
+    color: #080d1a;
+}
+
+.secondary {
+    border: 1px solid #334155;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+section {
+    padding: 85px 12%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+.about {
+    background: #0d1424;
+}
+
+.about-text {
+    max-width: 750px;
+    color: #aab5c9;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #151f35;
+    border: 1px solid #293650;
+    color: #c5d0ff;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.project {
+    background: #111a2c;
+    border: 1px solid #26334c;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #788aff;
+}
+
+.project h3 {
+    margin-bottom: 12px;
+    color: #c5d0ff;
+}
+
+.project p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.contact {
+    background: #0d1424;
+    text-align: center;
+}
+
+.contact p {
+    color: #94a3b8;
+    margin: 15px auto 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #1e293b;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 20px 6%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    h1 {
+        letter-spacing: -1.5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">AI.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+    <h1>
+        Hi, I'm <span class="gradient">Abi Idris.</span><br>
+        I turn data into insights.
+    </h1>
+
+    <p class="description">
+        Business Intelligence Engineering student passionate
+        about data analytics, visualization, and transforming
+        complex information into meaningful decisions.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Work ↗</a>
+        <a href="#contact" class="btn secondary">Get In Touch</a>
+    </div>
+</header>
+
+<section class="about" id="about">
+    <div class="tag">01 / ABOUT ME</div>
+    <h2 class="section-title">A little about me.</h2>
+
+    <p class="about-text">
+        I'm a Business Intelligence Engineering student interested
+        in discovering the stories hidden inside data. I enjoy
+        working with analytical tools, building dashboards,
+        exploring datasets, and developing intelligent solutions
+        to real-world problems.
+    </p>
+</section>
+
+<section id="skills">
+    <div class="tag">02 / EXPERTISE</div>
+    <h2 class="section-title">My Skills</h2>
+    <p class="section-subtitle">Technologies and tools I'm learning and working with.</p>
+
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">SQL</span>
+        <span class="skill">Power BI</span>
+        <span class="skill">Tableau</span>
+        <span class="skill">Data Analysis</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">HTML & CSS</span>
+        <span class="skill">Data Visualization</span>
+        <span class="skill">Business Intelligence</span>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="tag">03 / PORTFOLIO</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-subtitle">A selection of my academic and personal work.</p>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Airbnb Data Analysis</h3>
+            <p>
+                Exploring Airbnb data and creating interactive
+                visualizations to discover pricing and listing trends.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Data Visualization</h3>
+            <p>
+                Building analytical dashboards to transform raw
+                datasets into clear and useful business insights.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Ontology Engineering</h3>
+            <p>
+                Designing knowledge models and semantic
+                relationships using Description Logic and Protégé.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="tag">04 / CONTACT</div>
+    <h2 class="section-title">Let's connect.</h2>
+
+    <p>
+        Interested in collaborating or discussing a project?
+        Feel free to reach out.
+    </p>
+
+    <a href="mailto:your-email@example.com" class="btn primary">
+        Send Me an Email ↗
+    </a>
+</section>
+
+<footer>
+    © 2026 Abi Idris. Built with passion and curiosity.
+</footer>
+
+</body>
+</html>
